@@ -1,0 +1,62 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dhanyashree Portfolio</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="logo">Dhanyashree GK</div>
+
+       <ul class="nav-links">
+    <li>
+        <a href="{% url 'home' %}" 
+           class="{% if request.path == '/' %}active{% endif %}">
+           Home
+        </a>
+    </li>
+
+    <li>
+        <a href="{% url 'about' %}" 
+           class="{% if 'about' in request.path %}active{% endif %}">
+           About
+        </a>
+    </li>
+
+    <li>
+        <a href="{% url 'projects' %}" 
+           class="{% if 'projects' in request.path %}active{% endif %}">
+           Projects
+        </a>
+    </li>
+
+    <li>
+        <a href="{% url 'resume' %}" 
+           class="{% if 'resume' in request.path %}active{% endif %}">
+           Resume
+        </a>
+    </li>
+
+    <li>
+        <a href="{% url 'contact' %}" 
+           class="{% if 'contact' in request.path %}active{% endif %}">
+           Contact
+        </a>
+    </li>
+</ul>
+
+        <a href="#" class="btn btn-pink">Download CV</a>
+    </nav>
+
+    {% block content %}{% endblock %}
+
+</body>
+</html>

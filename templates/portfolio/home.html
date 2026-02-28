@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<section class="hero"  id="home">
+    <div class="hero-left">
+        <p class="hello">Hello</p>
+        <h1>I Am <span>Dhanyashree G K</span></h1>
+        <h2>Aspiring Full stack developer</h2>
+        <p class="degree">
+            BE (Electronics and Communication Engineering)
+        </p>
+
+        <div class="buttons">
+            <a href="#" class="btn">Projects</a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+
+    <div class="hero-right">
+    <div class="glow-circle">
+        <img src="{% static 'images/profile.jpeg' %}" alt="Profile">
+    </div>
+
+    <div class="card-info">
+        <p>Aspiring Full Stack Developer</p>
+        <h3>Dhanyashree G K</h3>
+    </div>
+</div>
+</section>
+<section class="about" id="about"></section>
+<section class="projects" id="projects"></section>
+<section class="resume" id="resume"></section>
+<section class="contact" id="contact"></section>
+
+
+{% endblock %}

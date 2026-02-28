@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<section class="contact-section" id="contact">
+
+    <h1 class="contact-title">Contact Me!</h1>
+    <p class="contact-subtitle">
+        Have questions, feedback, or just want to say hello? Reach out — I'm happy to connect.
+    </p>
+
+    <div class="contact-container">
+
+        <!-- Left Side -->
+        <div class="contact-info">
+            <h2>Let's Work Together</h2>
+
+            <div class="contact-item">
+                <strong>📞 Phone:</strong> +91 9876543210
+            </div>
+
+            <div class="contact-item">
+                <strong>📧 Email:</strong> dhanya@gmail.com
+            </div>
+
+            <div class="contact-item">
+                <strong>📍 Address:</strong> Your City, India
+            </div>
+        </div>
+
+        <!-- Right Side Form -->
+        <div class="contact-form">
+            <form method="POST">
+                {% csrf_token %}
+
+                <input type="text" name="name" placeholder="User Name" required>
+                <input type="email" name="email" placeholder="E-mail" required>
+                <input type="text" name="subject" placeholder="Subject" required>
+
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="btn-send">Send Message</button>
+                <button type="reset" class="btn-reset">Reset</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
